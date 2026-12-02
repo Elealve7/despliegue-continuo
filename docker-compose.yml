@@ -7,7 +7,4 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - site:/usr/share/nginx/html:ro
-
-volumes:
-  site:
+      - ./src:/usr/share/nginx/html
