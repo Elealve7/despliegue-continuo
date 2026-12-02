@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .contenedor-1 {
+        background-color: rgb(217, 7, 7);
+        width: auto;
+        height: 200px;
+        padding: 50px;
+    }
+
+    .contenedor-2 {
+        background-color: greenyellow;
+        width: auto;
+        height: 200px;
+        padding: 50px;
+    }
+
+    .contenedor-3 {
+        background-color: aqua;
+        width: auto;
+        height: 200px;
+        padding: 50px;
+
+    }
+
+    .contenedor-1Alt {
+        background-color: rgb(43, 226, 183);
+        width: auto;
+        height: 200px;
+        padding: 50px;
+    }
+
+    .parrafo-1Alt {
+        color: rgb(246, 237, 237);
+        border-style: dotted;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+    }
+
+    .contenedor-2Alt {
+        background-color: rgb(43, 186, 226);
+        width: auto;
+        height: 200px;
+        padding: 50px;
+    }
+
+    .parrafo-2Alt {
+        color: rgb(12, 4, 247);
+        border-style: double;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    }
+
+    button {
+        padding: 10px;
+        background-color: black;
+        color: aliceblue;
+    }
+</style>
+
+<body>
+    <div>
+        <div id="div1" class="contenedor-1">
+            <h1>Cambiando estilos con setAtributte()</h1>
+            <button onclick="cambiaPrimerDiv()">Cambiar primer contenedor</button>
+            <button onclick="cambiaParrafo1()">Cambiar primer párrafo</button>
+            <p class="parrafo-1" id="parrafo-1">Párrafo 1</p>
+        </div>
+        <div id="div2" class="contenedor-2">
+            <h1>Cambiando estilos con className</h1>
+            <button onclick="cambiaSegundoDiv()">Cambiar segundo contenedor</button>
+            <button onclick="cambiaParrafo2()">Cambiar segundo párrafo</button>
+            <p class="parrafo-2" id="parrafo-2">Párrafo 2</p>
+        </div>
+        <div id="div3" class="contenedor-3">
+            <h1>Cambiando estilos con CSS externo</h1>
+            <button onclick="cambiaTercerDiv()">Cambiar tercer contenedor</button>
+            <button onclick="cambiaParrafo3()">Cambiar tercer párrafo</button>
+            <p class="parrafo-3" id="parrafo-3">Párrafo 3</p>
+        </div>
+    </div>
+    <script src='practica.js'></script>
+</body>
+
+</html>
